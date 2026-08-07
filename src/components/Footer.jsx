@@ -3,9 +3,9 @@ function Footer() {
     <footer className="footer">
       <h2>🚀 React Hooks Dashboard</h2>
 
-      <p>Interactive React Hooks Project</p>
+      <p>#ReactJS3</p>
 
-      <p>Created by Muhammad Inzi Alfarizi</p>
+      <p>Designed by Akabeaer</p>
 
       <small>© 2026 | Built with React + Vite</small>
     </footer>

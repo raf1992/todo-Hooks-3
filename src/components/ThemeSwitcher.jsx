@@ -12,6 +12,7 @@ function ThemeSwitcher() {
         padding: "20px",
       }}
     >
+      
       <h2>7. useContext</h2>
 
       <h3>Theme : {theme}</h3>
