@@ -5,7 +5,7 @@ function Footer() {
 
       <p>#ReactJS3</p>
 
-      <p>Designed by Akabeaer</p>
+      <p>Designed by Rafarel</p>
 
       <small>© 2026 | Built with React + Vite</small>
     </footer>
